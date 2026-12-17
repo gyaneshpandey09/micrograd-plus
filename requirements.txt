@@ -1,0 +1,6 @@
+torch
+pytest
+graphviz
+jupyterlab
+numpy
+matplotlib
